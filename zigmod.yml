@@ -15,8 +15,8 @@ dependencies:
       - sqlite-amalgamation-3480000/sqlite3.c
 
   - src: git https://github.com/nektro/zig-tracer
-  - src: git https://github.com/nektro/zig-whatwg-url
   - src: git https://github.com/nektro/zig-extras
   - src: git https://github.com/nektro/zig-net
   - src: git https://github.com/nektro/zig-nio
   - src: git https://git.nektro.net/lib/zig/sys/
+  - src: git https://git.nektro.net/lib/zig/whatwg-url/
